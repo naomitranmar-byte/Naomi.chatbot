@@ -1,0 +1,10 @@
+#ignorar la carpeta steamlit
+.streamlit
+
+#ignora el entorno virtual
+.env
+.venv
+
+#ignora el archivo txt
+.txt
+
